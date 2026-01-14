@@ -5,6 +5,6 @@ technology enthusiast acquring some knowledge.')
 ```
 ---
 ### 📚 ongoing studies 
-- `HTML, CSS3 and JS`
+- `HTML5, CSS3 and JS`
 - `Python3 and C language`
 - `Linux`
